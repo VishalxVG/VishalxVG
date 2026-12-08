@@ -1,8 +1,8 @@
 Hi I am Vishal  😊 
 
-- 👨‍🎓 I'm a 20-year-old with a strong passion for coding and technology.
-- 🏢 I'm currently studying at SRM UNIVERSITY 
-- 👨‍💻 Completing my BTech degree in COMPUTER SCIENCE AND ENGINEERING
+- 👨‍🎓 I'm a 23-year-old with a strong passion for coding and technology.
+- 🏢 I'm currently working at Accenture 
+- 👨‍💻 Completed my BTech degree in COMPUTER SCIENCE AND ENGINEERING
 - 🌱 I’m currently learning FLUTTER DEVELOPMENT , PYTHON AUTOMATION and also interested in MACHINE LEARNING
 - 💀 I have a strong foundation in Data Structures and Algorithms and am specialized in Python, C, C++ languages.
 - 👯 I’m interested in collaborating on app development and machine learning projects
